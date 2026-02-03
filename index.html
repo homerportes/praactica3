@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>República Dominicana - Descubre el Paraíso Caribeño</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🇩🇴 República Dominicana</div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#cultura">Cultura</a></li>
+                <li><a href="#turismo">Turismo</a></li>
+                <li><a href="#gastronomia">Gastronomía</a></li>
+                <li><a href="#galeria">Galería</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">República Dominicana</h1>
+            <p class="hero-subtitle">Descubre el corazón del Caribe</p>
+            <button class="btn-primary" id="exploreBtn">Explorar</button>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Información General -->
+    <section class="info-section">
+        <div class="container">
+            <h2 class="section-title">Sobre la República Dominicana</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="info-icon">🏛️</div>
+                    <h3>Capital</h3>
+                    <p>Santo Domingo</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">👥</div>
+                    <h3>Población</h3>
+                    <p>10.8 millones</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🗣️</div>
+                    <h3>Idioma</h3>
+                    <p>Español</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">💰</div>
+                    <h3>Moneda</h3>
+                    <p>Peso Dominicano (DOP)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cultura -->
+    <section id="cultura" class="culture-section">
+        <div class="container">
+            <h2 class="section-title">Cultura y Tradiciones</h2>
+            <div class="culture-content">
+                <div class="culture-text">
+                    <h3>Una Mezcla Única</h3>
+                    <p>La cultura dominicana es una rica fusión de influencias taínas, africanas y españolas. Esta mezcla se refleja en nuestra música, arte, religión y tradiciones.</p>
+                    <h3>🎵 Música</h3>
+                    <p>El merengue y la bachata son los ritmos que identifican al país. El merengue fue declarado Patrimonio Cultural Inmaterial de la Humanidad por la UNESCO.</p>
+                    <h3>⚾ Deportes</h3>
+                    <p>El béisbol es el deporte nacional y una verdadera pasión dominicana. El país ha producido numerosos jugadores destacados en las Grandes Ligas.</p>
+                </div>
+                <div class="culture-image">
+                    <div class="image-placeholder">🎭</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Turismo -->
+    <section id="turismo" class="tourism-section">
+        <div class="container">
+            <h2 class="section-title">Destinos Turísticos</h2>
+            <div class="tourism-grid">
+                <div class="tourism-card" data-place="punta-cana">
+                    <div class="card-image">🏖️</div>
+                    <h3>Punta Cana</h3>
+                    <p>Playas de arena blanca y aguas cristalinas. El paraíso del turismo de lujo.</p>
+                    <button class="btn-info">Más Info</button>
+                </div>
+                <div class="tourism-card" data-place="santo-domingo">
+                    <div class="card-image">🏰</div>
+                    <h3>Zona Colonial</h3>
+                    <p>La primera ciudad europea del Nuevo Mundo. Patrimonio de la Humanidad.</p>
+                    <button class="btn-info">Más Info</button>
+                </div>
+                <div class="tourism-card" data-place="samana">
+                    <div class="card-image">🐋</div>
+                    <h3>Samaná</h3>
+                    <p>Avistamiento de ballenas jorobadas y playas vírgenes espectaculares.</p>
+                    <button class="btn-info">Más Info</button>
+                </div>
+                <div class="tourism-card" data-place="jarabacoa">
+                    <div class="card-image">🏔️</div>
+                    <h3>Jarabacoa</h3>
+                    <p>La ciudad de la eterna primavera. Montañas, ríos y aventura.</p>
+                    <button class="btn-info">Más Info</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gastronomía -->
+    <section id="gastronomia" class="gastronomy-section">
+        <div class="container">
+            <h2 class="section-title">Gastronomía Dominicana</h2>
+            <div class="food-carousel">
+                <button class="carousel-btn prev" id="prevBtn">‹</button>
+                <div class="food-items">
+                    <div class="food-item active">
+                        <div class="food-emoji">🍖</div>
+                        <h3>La Bandera</h3>
+                        <p>Plato típico: arroz, habichuelas, carne y ensalada</p>
+                    </div>
+                    <div class="food-item">
+                        <div class="food-emoji">🍗</div>
+                        <h3>Chicharrón</h3>
+                        <p>Carne de cerdo frita crujiente, un clásico dominicano</p>
+                    </div>
+                    <div class="food-item">
+                        <div class="food-emoji">🍌</div>
+                        <h3>Mangú</h3>
+                        <p>Puré de plátano verde, perfecto para el desayuno</p>
+                    </div>
+                    <div class="food-item">
+                        <div class="food-emoji">🥘</div>
+                        <h3>Sancocho</h3>
+                        <p>Sopa tradicional con carnes y vegetales</p>
+                    </div>
+                    <div class="food-item">
+                        <div class="food-emoji">🥥</div>
+                        <h3>Habichuelas con Dulce</h3>
+                        <p>Postre tradicional de Semana Santa</p>
+                    </div>
+                </div>
+                <button class="carousel-btn next" id="nextBtn">›</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería Interactiva -->
+    <section id="galeria" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Galería</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="playas">Playas</button>
+                <button class="filter-btn" data-filter="montanas">Montañas</button>
+                <button class="filter-btn" data-filter="ciudades">Ciudades</button>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="playas">
+                    <div class="gallery-placeholder">🌊</div>
+                    <p>Playa Bávaro</p>
+                </div>
+                <div class="gallery-item" data-category="montanas">
+                    <div class="gallery-placeholder">⛰️</div>
+                    <p>Pico Duarte</p>
+                </div>
+                <div class="gallery-item" data-category="ciudades">
+                    <div class="gallery-placeholder">🏛️</div>
+                    <p>Catedral Primada</p>
+                </div>
+                <div class="gallery-item" data-category="playas">
+                    <div class="gallery-placeholder">🏝️</div>
+                    <p>Cayo Arena</p>
+                </div>
+                <div class="gallery-item" data-category="montanas">
+                    <div class="gallery-placeholder">🌲</div>
+                    <p>Valle de Jarabacoa</p>
+                </div>
+                <div class="gallery-item" data-category="ciudades">
+                    <div class="gallery-placeholder">🌆</div>
+                    <p>Malecón SD</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section class="quiz-section">
+        <div class="container">
+            <h2 class="section-title">¿Cuánto Sabes de RD?</h2>
+            <div class="quiz-container">
+                <div id="quiz">
+                    <h3 id="question">Cargando pregunta...</h3>
+                    <div id="answers"></div>
+                </div>
+                <div id="result" class="hidden"></div>
+                <button id="nextQuestion" class="btn-primary hidden">Siguiente Pregunta</button>
+            </div>
+            <div class="score-display">
+                <p>Puntuación: <span id="score">0</span> / <span id="totalQuestions">0</span></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>República Dominicana</h3>
+                    <p>Descubre la belleza del Caribe</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces</h3>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#cultura">Cultura</a></li>
+                        <li><a href="#turismo">Turismo</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p>📧 info@republicadominicana.com</p>
+                    <p>📱 +1 (809) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 República Dominicana. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
